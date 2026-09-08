@@ -62,4 +62,4 @@ This ecosystem was engineered by a passionate team of Computer Science & Systems
 - **[Debadrita Baksi](https://github.com/debadritabaksi)** — Founder, Lead AI/Systems Architect & Full Stack Developer
 - **[Debjeet Mazumder](https://github.com/KingDev4522)** — Co-Founder & Head of Platform Engineering
 
-*Built with passion, late-night debugging, and a shared vision.*
+
