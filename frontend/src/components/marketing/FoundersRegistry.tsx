@@ -57,19 +57,6 @@ const TEAM_MEMBERS: TeamMember[] = [
       instagram: "https://instagram.com/debadrita",
     },
   },
-  {
-    id: "member-2",
-    name: "Debjeet Mazumder",
-    role: "Co-Founder & Head of Platform Engineering",
-    badge: "CO-FOUNDER",
-    photoUrl: "/debjeet.jpg",
-    description: "Led the platform's full-stack architecture, focusing on complex client-side state management, API reliability, and database schema integrity. Engineered the secure compliance ledger and real-time dashboard data flow to ensure an enterprise-grade user experience.",
-    socials: {
-      linkedin: "https://linkedin.com/in/debjeet-mazumder",
-      github: "https://github.com/debjeetmazumder",
-      instagram: "https://instagram.com/debjeet",
-    },
-  },
 ];
 
 export default function FoundersRegistry() {
@@ -96,7 +83,7 @@ export default function FoundersRegistry() {
           </div>
           <div className="flex items-center gap-2 text-xs font-mono text-[#F5D061]/90 uppercase tracking-widest bg-slate-950/40 backdrop-blur-xl px-4 py-2 rounded-full border border-white/10 shadow-sm">
             <RotateCw size={13} className="text-[#E8B546] animate-spin" style={{ animationDuration: "8s" }} />
-            <span>Synchronized Dual Dossier</span>
+            <span>Verified Founder Dossier</span>
           </div>
         </div>
 
@@ -124,8 +111,8 @@ export default function FoundersRegistry() {
           {/* Softly pulsing golden aura behind cards */}
           <div className="absolute -inset-12 bg-[#D4AF37]/20 blur-3xl rounded-full pointer-events-none animate-pulse" />
 
-          {/* Dual-Card Grid */}
-          <div className="relative z-10 grid md:grid-cols-2 gap-8">
+          {/* Founder Card */}
+          <div className="relative z-10 max-w-md mx-auto">
             {TEAM_MEMBERS.map((member) => (
               <FlippableMemberCard 
                 key={member.id} 
@@ -182,7 +169,7 @@ function FlippableMemberCard({
           {/* Ornamental Inner Border */}
           <div className="absolute inset-3 rounded-xl border border-white/10 pointer-events-none" />
 
-          {/* Top Row: Standardized Badge (FOUNDER / CO-FOUNDER) */}
+          {/* Top Row: Standardized Badge (FOUNDER) */}
           <div className="relative z-10 flex justify-between items-center">
             <span className="text-[11px] font-mono font-bold tracking-[0.25em] text-[#F5D061]/90 bg-[#D4AF37]/10 border border-[#D4AF37]/30 px-3.5 py-1 rounded-full uppercase shadow-sm">
               {member.badge}
@@ -198,14 +185,14 @@ function FlippableMemberCard({
               {member.name}
             </h3>
             <p className="text-xs font-mono text-[#E8B546]/80 uppercase tracking-[0.25em]">
-              {member.badge === "FOUNDER" ? "Chief Executive & Architect" : "Head of Platform Engineering"}
+              Chief Executive &amp; Architect
             </p>
           </div>
 
           {/* Bottom Row: Interaction Cue */}
           <div className="relative z-10 pt-4 border-t border-white/10 flex items-center justify-center gap-2 text-xs font-mono text-[#F5D061]/80 uppercase tracking-widest">
             <RotateCw size={13} className="text-[#E8B546]/80 animate-spin" style={{ animationDuration: "8s" }} />
-            <span>Synchronized Dual-Flip Active</span>
+            <span>Founder Dossier Flip Active</span>
           </div>
         </div>
 
