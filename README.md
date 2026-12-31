@@ -61,5 +61,5 @@ Moving beyond legacy cold outreach, Subscio continuously listens to active buyin
 
 This ecosystem was engineered by a passionate team of Computer Science & Systems Engineering builders:
 
-- **[Debadrita Baksi](https://github.com/debadritabaksi)** — Founder and **[Debjeet Mazumder](https://github.com/kingdev4522)** — Co-Founder
+- **[Debadrita Baksi](https://github.com/debadritabaksi)** and **[Debjeet Mazumder](https://github.com/kingdev4522)** 
 
